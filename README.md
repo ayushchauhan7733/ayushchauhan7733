@@ -13,18 +13,21 @@
 
 ## [▶ Try Delivery Hub live](https://ayushchauhan7733.github.io/delivery-hub/)
 
-I built one app for a whole project, from charter to closing. It opens with a sample project, so there is nothing to set up.
+I built one connected app for a whole project, from charter to closing: 26 tools that share the same data, so a change in one shows up everywhere. It opens with a sample programme, so there is nothing to set up.
 
-[![Delivery Hub overview, with traffic lights and a list of what needs attention](https://github.com/ayushchauhan7733/delivery-hub/raw/main/docs/overview.png)](https://ayushchauhan7733.github.io/delivery-hub/)
+[![Delivery Hub Command Center, with traffic lights and a list of what needs attention](https://github.com/ayushchauhan7733/delivery-hub/raw/main/docs/overview.png)](https://ayushchauhan7733.github.io/delivery-hub/command-center/)
 
 | Jump to | Question it answers |
 |---|---|
-| [Risk register](https://ayushchauhan7733.github.io/delivery-hub/#Risks) | What could go wrong, and who is dealing with it? |
-| [Resource planner](https://ayushchauhan7733.github.io/delivery-hub/#People) | Who is overloaded, and who can help? |
-| [Sprints](https://ayushchauhan7733.github.io/delivery-hub/#Sprints) | Are we on track, and how fast do we really go? |
-| [Schedule](https://ayushchauhan7733.github.io/delivery-hub/#Schedule) | When will it finish, and how sure are we? |
-| [Change requests](https://ayushchauhan7733.github.io/delivery-hub/#Changes) | What happens to the date and cost if we say yes? |
-| [Status report](https://ayushchauhan7733.github.io/delivery-hub/#Report) | What do I send the sponsor? |
+| [Command Center](https://ayushchauhan7733.github.io/delivery-hub/command-center/) | How is the project doing, and what needs attention first? |
+| [Risk register](https://ayushchauhan7733.github.io/delivery-hub/tools/risks/) | What could go wrong, and who is dealing with it? |
+| [Capacity and workload](https://ayushchauhan7733.github.io/delivery-hub/tools/people/) | Who is overloaded, and who can help? |
+| [Sprints](https://ayushchauhan7733.github.io/delivery-hub/tools/sprints/) | Are we on track, and how fast do we really go? |
+| [Schedule](https://ayushchauhan7733.github.io/delivery-hub/tools/schedule/) | When will it finish, and how sure are we? |
+| [Change control](https://ayushchauhan7733.github.io/delivery-hub/tools/changes/) | What happens to the date and cost if we say yes? |
+| [Status report](https://ayushchauhan7733.github.io/delivery-hub/tools/report/) | What do I send the sponsor? |
+| [Project simulator](https://ayushchauhan7733.github.io/delivery-hub/tools/simulator/) | Can you steer a project through a few months of surprises? |
+| [PM Copilot](https://ayushchauhan7733.github.io/delivery-hub/copilot/) | What should I do next? (Works without AI; an AI model is optional) |
 
 [Code and how the numbers work](https://github.com/ayushchauhan7733/delivery-hub) · [Portfolio page](https://ayushchauhan7733.github.io)
 
