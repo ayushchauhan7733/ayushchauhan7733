@@ -1,4 +1,13 @@
+<div align="center">
+
 # Ayush Chauhan
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Jetbrains+Mono&size=22&duration=3000&color=2E9AFE&center=true&vCenter=true&width=600&lines=Engineering+projects+and+the+people+who+deliver+them;Offshore+wind+%7C+Turbine+loads;Planning%2C+risk+and+delivery+across+India+and+Denmark" alt="Engineering projects and the people who deliver them" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-ayushchauhan7733.github.io-2E9AFE?style=flat)](https://ayushchauhan7733.github.io)
+![Location](https://img.shields.io/badge/Based%20in-Bengaluru%2C%20India-555555?style=flat)
+
+</div>
 
 I lead engineering projects and the people who deliver them. I manage an 18-member team at Siemens Gamesa in Bengaluru, working on offshore wind turbines with colleagues in India and Denmark. I have more than 10 years in engineering, across wind energy and bridge design.
 
@@ -62,6 +71,22 @@ These are personal projects built with the help of AI tools. They use invented d
 - **Wind engineering:** turbine loads, validation, certification, energy yield
 - **People:** coaching, resource allocation, cross-functional and global teams
 
+## Tech stack
+
+![Jira](https://img.shields.io/badge/-Jira-0052CC?logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/-Confluence-172B4D?logo=confluence&logoColor=white)
+![MS Project](https://img.shields.io/badge/-MS%20Project-31752F?logoColor=white)
+![Primavera P6](https://img.shields.io/badge/-Primavera%20P6-C74634?logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![SAP](https://img.shields.io/badge/-SAP-0FAAFF?logo=sap&logoColor=white)
+![Teamcenter](https://img.shields.io/badge/-Teamcenter-009999?logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/-MATLAB-E16737?logo=mathworks&logoColor=white)
+![Excel VBA](https://img.shields.io/badge/-Excel%20VBA-217346?logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
+
+**Engineering tools:** BHAWC, SIMPACK, OrcaFlex, PLM
+
 ## Experience
 
 | | |
@@ -74,4 +99,11 @@ These are personal projects built with the help of AI tools. They use invented d
 
 **Education:** M.Tech, Thapar; B.Tech, KIET. Working towards the PMP.
 
-**Tools:** Jira, MS Project, Primavera P6, Power BI, SAP, Teamcenter, Confluence, Python, MATLAB, Excel VBA
+## GitHub stats
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ayushchauhan7733&show_icons=true&theme=radical&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushchauhan7733&layout=compact&theme=radical&hide_border=true)
+
+</div>
