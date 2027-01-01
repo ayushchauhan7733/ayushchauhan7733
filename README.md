@@ -2,7 +2,7 @@
 
 # Ayush Chauhan
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Jetbrains+Mono&size=22&duration=3000&color=2E9AFE&center=true&vCenter=true&width=600&lines=Engineering+projects+and+the+people+who+deliver+them;Offshore+wind+%7C+Turbine+loads;Planning%2C+risk+and+delivery+across+India+and+Denmark" alt="Engineering projects and the people who deliver them" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Jetbrains+Mono&size=22&duration=3000&color=2E9AFE&center=true&vCenter=true&width=760&lines=Engineering+projects+and+the+people+behind+them;Offshore+wind+%7C+Turbine+loads;Planning%2C+risk+and+delivery+%7C+India+and+Denmark" alt="Engineering projects and the people who deliver them" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ayushchauhan7733.github.io-2E9AFE?style=flat)](https://ayushchauhan7733.github.io)
 ![Location](https://img.shields.io/badge/Based%20in-Bengaluru%2C%20India-555555?style=flat)
@@ -98,12 +98,3 @@ These are personal projects built with the help of AI tools. They use invented d
 **Awards:** Technology Excellence, Team Impact and Customer Satisfaction (Siemens Gamesa); Lead with Transparency (GE)
 
 **Education:** M.Tech, Thapar; B.Tech, KIET. Working towards the PMP.
-
-## GitHub stats
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ayushchauhan7733&show_icons=true&theme=radical&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushchauhan7733&layout=compact&theme=radical&hide_border=true)
-
-</div>
