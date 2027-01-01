@@ -9,58 +9,62 @@
 
 </div>
 
-I lead engineering projects and the people who deliver them. I manage an 18-member team at Siemens Gamesa in Bengaluru, working on offshore wind turbines with colleagues in India and Denmark. I have more than 10 years in engineering, across wind energy and bridge design.
+**I lead engineering projects and the people who deliver them.** I manage an 18-member team at Siemens Gamesa in Bengaluru, working on offshore wind turbines. 10+ years in engineering.
 
-See the work at a glance on my [portfolio page](https://ayushchauhan7733.github.io).
+## [▶ Try Delivery Hub live](https://ayushchauhan7733.github.io/delivery-hub/)
 
-## Start here
+I built one app for a whole project, from charter to closing. It opens with a sample project, so there is nothing to set up.
 
-**[Delivery Hub](https://ayushchauhan7733.github.io/delivery-hub/)** An app you can try now. It takes a project from product ideas to plan, people, budget, risks and status report, and shows how a change in one affects the rest. ([Code](https://github.com/ayushchauhan7733/delivery-hub))
+[![Delivery Hub overview, with traffic lights and a list of what needs attention](https://github.com/ayushchauhan7733/delivery-hub/raw/main/docs/overview.png)](https://ayushchauhan7733.github.io/delivery-hub/)
 
-**[Can we promise 18 December?](https://github.com/ayushchauhan7733/project-management-toolkit/blob/main/example/decision-note.md)** A two-minute decision note on an invented project. The plan looks a week early but has only a 43% chance of finishing on time. The note compares two fixes and picks the one that raises it to 87%.
+| Jump to | Question it answers |
+|---|---|
+| [Risk register](https://ayushchauhan7733.github.io/delivery-hub/#Risks) | What could go wrong, and who is dealing with it? |
+| [Resource planner](https://ayushchauhan7733.github.io/delivery-hub/#People) | Who is overloaded, and who can help? |
+| [Sprints](https://ayushchauhan7733.github.io/delivery-hub/#Sprints) | Are we on track, and how fast do we really go? |
+| [Schedule](https://ayushchauhan7733.github.io/delivery-hub/#Schedule) | When will it finish, and how sure are we? |
+| [Change requests](https://ayushchauhan7733.github.io/delivery-hub/#Changes) | What happens to the date and cost if we say yes? |
+| [Status report](https://ayushchauhan7733.github.io/delivery-hub/#Report) | What do I send the sponsor? |
 
-## Project management projects
+[Code and how the numbers work](https://github.com/ayushchauhan7733/delivery-hub) · [Portfolio page](https://ayushchauhan7733.github.io)
 
-**Plan**
+## Best small projects
+
+| Project | What it shows |
+|---|---|
+| [Can we promise 18 December?](https://github.com/ayushchauhan7733/project-management-toolkit/blob/main/example/decision-note.md) | A two-minute decision note. The plan looks a week early but has only a 43% chance of finishing on time |
+| [Schedule risk simulator](https://github.com/ayushchauhan7733/schedule-risk-simulator) | Will the plan hold? |
+| [Resource load planner](https://github.com/ayushchauhan7733/resource-load-planner) | Who is overloaded, and who can help? |
+| [Turbine load assessment](https://github.com/ayushchauhan7733/turbine-load-assessment) | Is this turbine strong enough for this site? |
+| [Load validation](https://github.com/ayushchauhan7733/load-validation) | Can we trust the simulation? |
+
+<details>
+<summary><b>All other projects</b></summary>
+
+### Project management
 
 | Project | Question it answers |
 |---|---|
 | [Project management toolkit](https://github.com/ayushchauhan7733/project-management-toolkit) | What should each project document say? |
-| [Schedule risk simulator](https://github.com/ayushchauhan7733/schedule-risk-simulator) | Will the plan hold? |
-| [Resource load planner](https://github.com/ayushchauhan7733/resource-load-planner) | Who is overloaded, and who can help? |
 | [Project prioritiser](https://github.com/ayushchauhan7733/project-prioritiser) | Which projects should we fund? |
-
-**Run**
-
-| Project | Question it answers |
-|---|---|
 | [Project status report](https://github.com/ayushchauhan7733/project-status-report) | What does the sponsor need to know? |
 | [Sprint forecast](https://github.com/ayushchauhan7733/sprint-forecast) | When will the backlog be finished? |
 | [Supplier scorecard](https://github.com/ayushchauhan7733/supplier-scorecard) | Which supplier needs a call? |
 
-## Wind engineering projects
+### Wind engineering
 
-These follow the order of a real project, from first measurement to certificate. The [example loads report](https://ayushchauhan7733.github.io/example-loads-report.html) shows the result.
-
-**Before the wind farm is built**
+The [example loads report](https://ayushchauhan7733.github.io/example-loads-report.html) shows where these end up.
 
 | Project | Question it answers |
 |---|---|
 | [Wind resource assessment](https://github.com/ayushchauhan7733/wind-resource-assessment) | How windy is the site, really? |
 | [Wind farm micrositing](https://github.com/ayushchauhan7733/wind-farm-micrositing) | Where should each turbine stand? |
 | [Wind energy calculator](https://github.com/ayushchauhan7733/wind-energy-calculator) | How much energy, and how sure are we? |
-
-**Loads and certification**
-
-| Project | Question it answers |
-|---|---|
-| [Turbine load assessment](https://github.com/ayushchauhan7733/turbine-load-assessment) | Is this turbine strong enough for this site? |
-| [Load validation](https://github.com/ayushchauhan7733/load-validation) | Can we trust the simulation? |
 | [Fatigue load calculator](https://github.com/ayushchauhan7733/fatigue-load-calculator) | Which loads wear a turbine out? |
 | [Loads report builder](https://github.com/ayushchauhan7733/loads-report-builder) | Are the report's numbers up to date? |
 | [Certification toolkit](https://github.com/ayushchauhan7733/certification-toolkit) | What still stops us submitting? |
 
-These are personal projects built with the help of AI tools. They use invented data and contain nothing from any employer.
+</details>
 
 ## What I do
 
@@ -98,3 +102,7 @@ These are personal projects built with the help of AI tools. They use invented d
 **Awards:** Technology Excellence, Team Impact and Customer Satisfaction (Siemens Gamesa); Lead with Transparency (GE)
 
 **Education:** M.Tech, Thapar; B.Tech, KIET. Working towards the PMP.
+
+---
+
+These are personal projects built with the help of AI tools. They use invented data and contain nothing from any employer.
